@@ -1,26 +1,24 @@
-# Signet Jewelers — Model Review and Open-Items Register
+# Signet Jewelers — Model Review
 
-## Review status
+## Model scope
 
-**Published repository workbook:** Analyst v3 DCF.  
-**Latest working development:** v4.1 pre-Q3 FY27 finalisation workbook, prepared separately and not yet published to this repository.
+The Signet case study presents a DCF valuation and forecast analysis. The published repository workbook is Analyst v3. A subsequent v4.1 pre-Q3 FY27 working version expanded the forecast framework, supporting schedules and quality-control documentation; that later workbook is not included in the public case folder.
 
-The published workbook and the later working version must not be conflated. The published v3 file remains the only Signet workbook in the GitHub case folder. The v4.1 work adds an integrated forecast framework, working-capital schedules, capital-return bridge, lease disclosure schedule, provisional peer screen and expanded QC documentation.
+## Analytical framework
 
-## v4.1 development summary
+The later working version includes:
 
-The v4.1 working version includes:
 - Linked income statement, cash flow statement and balance sheet forecasts.
 - Separate operating working-capital drivers for inventory, trade receivables, other current assets, accounts payable, accrued expenses and deferred revenue.
 - A FY27 adjusted EBITDA guidance diagnostic that retains the approximately US$55.4m unexplained proxy gap rather than plugging it.
 - A capital-return bridge that distinguishes reported cash from an estimated post-quarter pro forma cash figure.
 - A lease disclosure schedule and illustrative roll-forward, clearly labelled where assumptions are required.
-- A provisional trading peer screen; not yet a fully sourced peer-by-peer market-comps rebuild.
+- A provisional trading peer screen.
 - Additional balance-sheet and formula checks, QC checklist and finalisation notes.
 
-The information cut-off is pre-Q3 FY27. The model does not incorporate the Q3 FY27 results.
+The v4.1 information cut-off is pre-Q3 FY27 and does not incorporate the Q3 FY27 results. The public v3 workbook has its own earlier information cut-off.
 
-## Open items
+## Areas requiring judgement or further refinement
 
 1. **FY27 guidance:** Reconcile the adjusted EBIT plus D&A proxy to company adjusted EBITDA guidance using disclosed adjustments; do not force an unsupported plug.
 2. **Lease accounting:** Complete linked lease-liability and right-of-use asset schedules, including additions, payments, interest, depreciation and current / non-current classification, before representing the lease forecast as fully integrated.
@@ -31,8 +29,8 @@ The information cut-off is pre-Q3 FY27. The model does not incorporate the Q3 FY
 7. **Capital allocation:** Add a defensible distribution / repurchase policy and test the impact on cash accumulation and equity value.
 8. **Valuation:** Continue to challenge terminal margins, reinvestment, terminal ROIC, WACC and terminal-value dependence.
 
-## Interpretation
+## Model interpretation
 
-A PASS means only that the programmed arithmetic test passed. It does not prove that the underlying assumption is correct, that a formula is conceptually appropriate, or that the model is complete. The v4.1 working version is not a fully audited or diligence-ready investment-banking model.
+A PASS means only that the programmed arithmetic test passed. It does not prove that the underlying assumption is correct, that a formula is conceptually appropriate, or that every accounting schedule is complete. Model outputs should be interpreted in light of the workbook version, information cut-off, assumptions and limitations documented above.
 
 Independent educational portfolio work only. Not investment advice, a price target or a recommendation to transact in any security.
