@@ -6,7 +6,7 @@
 
 This independent case study analyses the announced take-private of BILL Holdings by TPG, alongside Corpay's strategic minority investment and 2030 option structure. The work focuses on the transaction mechanics behind the headline offer: fully diluted equity consideration, enterprise-value adjustments, corporate liquidity, acquisition funding, operating performance and the economics of Corpay's potential future ownership increase.
 
-The analysis is based on public transaction materials and BILL's FY2026 Form 10-K and Q1 FY2027 Form 10-Q. The working Excel model has been developed and selected schedules have been reconciled. It remains an analyst-built working draft, not a completed or independently audited transaction model.
+The analysis is based on public transaction materials and BILL's FY2026 Form 10-K and Q1 FY2027 Form 10-Q. The Excel model is published in this case-study folder and selected schedules have been reconciled. It remains an analyst-built working draft, not a completed or independently audited transaction model. [Download the TPG / Corpay / BILL transaction model](TPG_Corpay_BILL_Transaction_Model.xlsx).
 
 ## Transaction snapshot
 
@@ -95,7 +95,7 @@ These are outputs of the analyst's selected assumptions, including entry value, 
 
 **Status: working integrated transaction model; selected schedule reconciliations completed; full model audit outstanding.**
 
-The current draft has not been released as a downloadable workbook in this repository. Before publication of the workbook or reliance on the outputs, the remaining work includes:
+The published workbook remains a working draft. Before relying on the outputs, the remaining work includes:
 
 - Recalculate the complete workbook and review formula integrity across all schedules.
 - Complete the integrated three-statement and debt / cash-flow reconciliation.
