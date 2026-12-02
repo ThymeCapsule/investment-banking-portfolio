@@ -1,51 +1,43 @@
-# Signet Jewelers — Unlevered DCF Valuation
+# Signet Jewelers — Integrated DCF and Forecast Framework
 
 ## Case question
 
-What indicative standalone equity value is implied by forecast unlevered free cash flow, and how sensitive is that value to WACC, terminal growth and the exit EV/EBITDA assumption?
+What indicative standalone equity value is implied by Signet's forecast unlevered free cash flow, and how sensitive is that value to operating assumptions, WACC and terminal-value methodology?
 
-## Canonical deliverable
+## Published repository version
 
-- [Signet DCF — Analyst v3 workbook](Signet_DCF_Analyst_v3.xlsx)
-- [Detailed DCF review and open items](../../docs/SIGNET_MODEL_REVIEW.md)
+- [Published Analyst v3 workbook](Signet_DCF_Analyst_v3.xlsx)
+- [Detailed model review and open-items register](../../docs/SIGNET_MODEL_REVIEW.md)
 
-The Analyst v3 workbook is the canonical file. Earlier workbook copies and the previous PDF summary have been removed from this case folder so that the repository has one current source of model outputs. No separate memo or PDF summary is published.
+The repository currently contains the Analyst v3 workbook. A subsequent v4.1 pre-Q3 FY27 finalisation workbook has been prepared separately but has **not yet been published to this repository**. Do not treat the published v3 workbook as containing the later integrated forecast, working-capital, capital-return, lease or QC work.
 
-## Model snapshot
+## Latest development status — v4.1 pre-Q3 finalisation
 
-| Metric | Gordon growth | Exit multiple |
-|---|---:|---:|
-| Enterprise value | US$4,988.0m | US$4,236.6m |
-| Equity value | US$5,514.8m | US$4,763.4m |
-| Implied value per share | **US$140.33** | **US$121.21** |
-| Reference share price (9 Nov 2026) | US$118.58 | US$118.58 |
-| Implied difference to reference | 18.3% | 2.2% |
-| Terminal value / EV | 69.5% | — |
+The later working version expands the DCF into a linked forecast framework and adds:
 
-Key assumptions: 9.782% WACC, 2.0% Gordon-growth rate and 6.0x exit EV/EBITDA. The exit multiple is an analyst assumption and is not derived from a completed trading-comparables analysis.
+- Linked income statement, cash flow statement and balance sheet forecasts.
+- Operating working-capital schedules, including inventory, receivables, payables, accrued expenses and deferred revenue.
+- A FY27 adjusted EBITDA guidance diagnostic, with the unexplained gap retained rather than plugged.
+- A post-quarter capital-return bridge distinguishing reported cash from a mechanical pro forma estimate.
+- A lease disclosure / illustrative roll-forward schedule.
+- A provisional peer screen, explicitly distinguished from a fully rebuilt trading-comparables analysis.
+- Additional formula checks, QC checklist and finalisation notes.
 
-## Methodology and model architecture
+The v4.1 information cut-off is pre-Q3 FY27. It is not a post-Q3 update and does not incorporate the Q3 FY27 results.
 
-The workbook contains a model guide, FY27 H2 stub, inputs, DCF, one-page output, WACC / terminal-growth and exit-multiple sensitivities, source notes, guidance bridge, model checks and audit log.
+## Items deliberately not represented as fully resolved
 
-The H2 stub bridges FY27 company guidance to reported year-to-date results. H2 unlevered free cash flow is linked into the DCF rather than relying on a full-year proxy. H2 working capital is set to zero in the base case and separately sensitised; this is an assumption requiring further diligence.
+1. The FY27 adjusted EBITDA proxy remains approximately US$55.4m below the company guidance midpoint; this is a forecast diagnostic, not a formula error.
+2. Lease and deferred-tax forecasting still requires more detailed supporting schedules before full integration.
+3. The pro forma capital-return bridge is an estimate, not reported current cash or a final diluted share count.
+4. The peer screen is provisional and does not replace a consistently dated, peer-by-peer rebuild from company filings and market data.
+5. The long-term capital-return policy and resulting cash accumulation require further calibration.
+6. Terminal-value assumptions, terminal reinvestment and terminal ROIC remain important valuation sensitivities.
 
-## Model checks and open items
+## Interpretation and release discipline
 
-The workbook's mechanical checks pass for the revenue, EBITDA arithmetic, DCF enterprise-value bridge, equity-value bridge, H2 revenue / EBIT / capex bridges, stub FCF tie and cash bridge. The guidance midpoint diagnostic remains **REVIEW**: the model's adjusted EBIT plus annualised H1 D&A proxy is US$55.4m below company adjusted EBITDA guidance. This is a forecast diagnostic, not a formula error.
+The v4.1 working model is an analyst-built educational framework, not a diligence-ready valuation, investment recommendation, price target or proprietary investment-bank template. Mechanical balance-sheet and formula checks do not establish that assumptions are economically calibrated or that every accounting schedule is complete.
 
-Principal outstanding items:
+The published v3 workbook remains the only Signet Excel model currently stored in this GitHub folder. Publish the v4.1 workbook as a separate version before changing the canonical workbook link.
 
-1. Reconcile company adjusted EBITDA guidance to the EBIT-plus-D&A proxy without forcing an unsupported adjustment.
-2. Validate the H2 working-capital assumption using historical seasonality and operating balance-sheet drivers.
-3. Confirm cash, drawn debt, ABL utilisation, letters of credit and debt-like items at a common valuation date.
-4. Reconcile diluted shares and post-quarter repurchases / ASR to the chosen market date.
-5. Confirm lease treatment consistently across the DCF and any future peer analysis.
-6. Challenge terminal margins, reinvestment, terminal ROIC and the high terminal-value contribution.
-7. Complete a consistently dated trading-comparables analysis before treating the exit multiple as market-supported.
-
-## Interpretation
-
-This is an analyst-built DCF case study, not a full three-statement forecast, completed trading-comparables analysis, diligence-ready valuation or proprietary investment-bank template. Market price and risk inputs are dated 6–9 November 2026 while cash, debt and share-count inputs are based on 1 August 2026; the date mismatch is disclosed in the workbook.
-
-**Use:** independent educational modelling only. Not investment advice, a price target or a recommendation to buy or sell securities.
+Independent educational portfolio work only. Not investment advice or a recommendation to buy or sell securities.
