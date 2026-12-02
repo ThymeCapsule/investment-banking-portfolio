@@ -15,13 +15,15 @@ A focused collection of company valuation, transaction-analysis and corporate-cr
 | [Intuit / Mailchimp](transaction-case-studies/intuit-mailchimp/README.md) | US$3.68bn enterprise-value divestiture; carve-out, standalone valuation and sponsor returns | **New — analysis in progress.** All-cash sale; Intuit to reinvest US$368m into Bending Spoons equity. No independent valuation or LBO output published yet. |
 | [Marvell / Lumentum](transaction-case-studies/marvell-lumentum/README.md) | US$115bn all-stock combination; exchange ratio, pro forma ownership, dilution and AI optical-connectivity strategy | **New — analysis in progress.** Fixed 4.500 exchange ratio; announced pro forma ownership 67% / 33%. No independent merger valuation or accretion / dilution output published yet. |
 | [Frasers Group / Accent Group](transaction-case-studies/frasers-accent/README.md) | Takeover valuation and illustrative accretion / dilution | **In development.** A$0.65 cash offer case; full integrated merger model and source refresh remain outstanding. |
-| [Signet Jewelers](valuation-case-studies/signet-jewelers/README.md) | Unlevered DCF; Gordon-growth and exit-multiple methods | Analyst-built DCF. US$140.33 / US$121.21 per share under the two terminal-value methods; significant terminal-value and forecast-diagnostic review items remain. |
+| [Signet Jewelers](valuation-case-studies/signet-jewelers/README.md) | Integrated DCF and forecast framework; working-capital, capital-return and lease analysis | **Expanded working version — v4.1 pre-Q3 FY27.** Linked three-statement forecast and expanded QC; guidance reconciliation, lease / deferred-tax integration, final capital-return data and peer-by-peer comps remain open. The published repository workbook is still v3; see the case page for version status. |
 | [Northern Star Resources](valuation-case-studies/northern-star-resources/README.md) | Forecast-period asset NAV | A$13.89 per share under an FY27–FY36 explicit forecast and zero residual value beyond FY36; not a full reserve-life valuation. |
 | [NatWest Group](valuation-case-studies/natwest-group/README.md) | Integrated credit, regulatory-capital and excess-return framework | Expanded analyst model. Credit calibration, Basel 3.1 RWA, capital instruments and valuation integration remain open; no current per-share value published. |
 
 ## Current canonical valuation workbooks
 
-- [Signet DCF — Analyst v3](valuation-case-studies/signet-jewelers/Signet_DCF_Analyst_v3.xlsx)
+- [Signet DCF — Analyst v3 (published workbook)](valuation-case-studies/signet-jewelers/Signet_DCF_Analyst_v3.xlsx)
+
+The v4.1 pre-Q3 FY27 finalisation workbook has been prepared but is not yet published in this repository. The Signet case page and review note distinguish the later working version from the published v3 file.
 - [Northern Star NAV — Analyst v3](valuation-case-studies/northern-star-resources/Northern_Star_NAV_Analyst_v3.xlsx)
 - [NatWest integrated credit and capital model — v3](valuation-case-studies/natwest-group/NatWest_Full_Reg_Capital_Through_Cycle_Credit_Model_v3_Audit_Checked.xlsx)
 
