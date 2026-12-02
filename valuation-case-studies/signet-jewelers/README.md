@@ -1,6 +1,6 @@
 # Signet Jewelers — DCF Valuation and Forecast Analysis
 
-<badge>Completed portfolio case study</badge>
+**Completed portfolio case study**
 
 ## Case question
 
