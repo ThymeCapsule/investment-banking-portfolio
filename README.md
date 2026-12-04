@@ -14,7 +14,7 @@ A focused collection of company valuation, transaction-analysis and corporate-cr
 | [DoorDash / Instacart](transaction-case-studies/doordash-instacart/README.md) | Approx. US$17bn stock-and-cash strategic merger; financing, accretion / dilution and regulatory analysis | US$65.00 per share; at least 75% cash, stock capped at 25%; JPMorgan bridge commitment. |
 | [Intuit / Mailchimp](transaction-case-studies/intuit-mailchimp/README.md) | US$3.68bn enterprise-value divestiture; carve-out, standalone valuation and sponsor returns | All-cash sale; Intuit to reinvest US$368m into Bending Spoons equity. |
 | [Marvell / Lumentum](transaction-case-studies/marvell-lumentum/README.md) | US$115bn all-stock combination; exchange ratio, pro forma ownership, dilution and AI optical-connectivity strategy | Fixed 4.500 exchange ratio; announced pro forma ownership 67% / 33%. |
-| [Frasers Group / Accent Group](transaction-case-studies/frasers-accent/README.md) | Takeover valuation and illustrative accretion / dilution | Published working model v8; A$0.65 cash offer case. Formula checks pass, but consideration, accounting and integrated merger-model work remain open. [Open the Excel model](transaction-case-studies/frasers-accent/Frasers_Accent_Takeover_Model_v8.xlsx). |
+| [Frasers Group / Accent Group](transaction-case-studies/frasers-accent/README.md) | Takeover valuation and illustrative accretion / dilution | Published working model v9; A$0.65 cash offer case. Mechanical checks pass, but consideration, accounting and integrated merger-model work remain open. [Open the Excel model](transaction-case-studies/frasers-accent/Frasers_Accent_Takeover_Model_v9.xlsx). |
 | [Signet Jewelers](valuation-case-studies/signet-jewelers/README.md) | DCF valuation and forecast analysis; working-capital, capital-return and lease considerations | Completed valuation case study. The public workbook is Analyst v3; subsequent analytical development is documented on the case page and in the model review. |
 | [Northern Star Resources](valuation-case-studies/northern-star-resources/README.md) | Forecast-period asset NAV | A$13.89 per share under an FY27–FY36 explicit forecast and zero residual value beyond FY36; not a full reserve-life valuation. |
 | [NatWest Group](valuation-case-studies/natwest-group/README.md) | Integrated credit, regulatory-capital and excess-return framework | Analyst model covering credit, regulatory capital and valuation; see model documentation for calibration considerations. |
@@ -29,7 +29,7 @@ These are the canonical workbooks currently stored in the repository. Read each 
 
 ## Current canonical transaction workbooks
 
-- [Frasers / Accent takeover valuation and illustrative accretion model — v8](transaction-case-studies/frasers-accent/Frasers_Accent_Takeover_Model_v8.xlsx)
+- [Frasers / Accent takeover valuation and illustrative accretion model — v9](transaction-case-studies/frasers-accent/Frasers_Accent_Takeover_Model_v9.xlsx)
 - [TPG / Corpay / BILL transaction model](transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx)
 
 These transaction workbooks have different scopes. Read the corresponding case documentation and model review before interpreting outputs.
