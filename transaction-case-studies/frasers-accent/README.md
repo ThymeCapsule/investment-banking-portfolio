@@ -80,3 +80,17 @@ The final case study will answer:
 **In development.** The workbook is published as v8 for transparency, but transaction consideration, accounting, source consistency, peer calibration and integrated merger-model scope remain subject to validation. No fairness opinion, investment recommendation or price target is expressed.
 
 Independent educational modelling work only.
+
+
+## v9 working revision — 4 December 2026
+
+A v9 working revision has been prepared with four additional schedules:
+
+- **Acquisition_Accounting:** control assessment, previously held interest remeasurement, NCI, purchase-price allocation, deferred tax, goodwill and post-acquisition amortisation. Control is a manual IFRS 10 assessment; a 26% holding is not treated as automatic control.
+- **Integrated_Model:** linked income-statement and cash-flow framework, opening balance-sheet input map and forecast roll-forwards. It remains explicitly **OPEN** because the source workbook does not yet contain the full opening balance sheet and supporting debt / fixed-asset schedules.
+- **Funding_Returns:** sources-and-uses funding bridge, illustrative debt funding, five-year exit MOIC / IRR and explicit disclosure that bidder EBITDA is not sourced for leverage analysis.
+- **Offer_Sensitivity:** offer-price sensitivity and a visible reconciliation of the A$14.5m headline-consideration difference / approximately 22.3m implied additional securities.
+
+The v9 file is a **working draft**, not a final integrated merger model. Mechanical checks return OK, with **10 open source / methodology items** and **8 open model-control items**. The PPA and integrated balance sheet remain open pending source inputs and accounting judgements. The repository still contains the v8 workbook; the v9 workbook is supplied separately in this conversation and must be uploaded to the repository before this page can link to it.
+
+The revised workbook has 28 worksheets and approximately 2,106 formula cells. No cached formula-error values or #REF! formulas were identified in the final recalculated file. These are mechanical checks only and do not validate assumptions or accounting judgements.
