@@ -18,9 +18,9 @@ The A$0.65 offer price is not a live market price or a confirmed transaction out
 
 ## Published working model
 
-**[Download the Frasers–Accent takeover model v8](Frasers_Accent_Takeover_Model_v8.xlsx)**
+**[Open the Frasers–Accent takeover model v9](Frasers_Accent_Takeover_Model_v9.xlsx)**
 
-The v8 workbook is stored in this repository. It contains 24 worksheets covering transaction assumptions, consideration, standalone historicals and forecasts, DCF valuation, trading comparables, precedent references, offer-premium analysis, ownership thresholds, synergies, illustrative merger economics, accretion / dilution, source notes and model controls.
+The v9 workbook is the canonical working version stored in this repository. It contains 28 worksheets, retaining the original valuation and transaction analysis and adding acquisition-accounting, integrated-model, funding / returns and offer-sensitivity frameworks.
 
 The workbook is a **takeover valuation and illustrative accretion / dilution model**, not a complete integrated merger model.
 
@@ -42,11 +42,11 @@ At the workbook's **13 November 2026** valuation date and selected base scenario
 
 These are model-derived outputs, not independently validated fair values or a fairness opinion. The DCF is particularly sensitive to terminal value, and the accretion analysis is not supported by a complete integrated pro forma balance sheet and three-statement forecast.
 
-### Model-control status at v8
+### Model-control status at v9
 
 - Formula and programmed integrity checks return **OK**.
-- The workbook reports **9 open source / methodology items**.
-- The separate controls sheet reports **4 open items**, including the unresolved consideration reconciliation, missing peer beta inputs and missing Accent book net assets.
+- The workbook reports **10 open source / methodology items**.
+- The separate controls sheet reports **8 open model-control items**, including unresolved consideration, missing peer beta inputs, missing Accent book net assets and incomplete integrated financial statements.
 - The integrated balance sheet and three-statement cash flow are **not built**.
 - The headline maximum payable of approximately A$315.8m exceeds the basic-share cost of approximately A$301.3m by A$14.5m. The implied 22.3m additional securities have not been verified and remain excluded from the model's per-share share count.
 
@@ -77,7 +77,7 @@ The final case study will answer:
 
 ## Release status
 
-**In development.** The workbook is published as v8 for transparency, but transaction consideration, accounting, source consistency, peer calibration and integrated merger-model scope remain subject to validation. No fairness opinion, investment recommendation or price target is expressed.
+**In development.** The v9 workbook is the canonical published working version. Transaction consideration, accounting, source consistency, peer calibration and integrated merger-model scope remain subject to validation. No fairness opinion, investment recommendation or price target is expressed.
 
 Independent educational modelling work only.
 
@@ -91,6 +91,6 @@ A v9 working revision has been prepared with four additional schedules:
 - **Funding_Returns:** sources-and-uses funding bridge, illustrative debt funding, five-year exit MOIC / IRR and explicit disclosure that bidder EBITDA is not sourced for leverage analysis.
 - **Offer_Sensitivity:** offer-price sensitivity and a visible reconciliation of the A$14.5m headline-consideration difference / approximately 22.3m implied additional securities.
 
-The v9 file is a **working draft**, not a final integrated merger model. Mechanical checks return OK, with **10 open source / methodology items** and **8 open model-control items**. The PPA and integrated balance sheet remain open pending source inputs and accounting judgements. The repository still contains the v8 workbook; the v9 workbook is supplied separately in this conversation and must be uploaded to the repository before this page can link to it.
+The v9 file is a **working draft**, not a final integrated merger model. Mechanical checks return OK, with **10 open source / methodology items** and **8 open model-control items**. The PPA and integrated balance sheet remain open pending source inputs and accounting judgements. The v9 workbook is now committed in this repository and is the canonical working file.
 
 The revised workbook has 28 worksheets and approximately 2,106 formula cells. No cached formula-error values or #REF! formulas were identified in the final recalculated file. These are mechanical checks only and do not validate assumptions or accounting judgements.
