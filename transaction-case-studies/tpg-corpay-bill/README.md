@@ -4,9 +4,13 @@
 
 ## Executive summary
 
-This independent case study analyses the announced take-private of BILL Holdings by TPG, alongside Corpay's strategic minority investment and 2030 option structure. The work focuses on the transaction mechanics behind the headline offer: fully diluted equity consideration, enterprise-value adjustments, corporate liquidity, acquisition funding, operating performance and the economics of Corpay's potential future ownership increase.
+This independent case study examines the announced take-private of BILL Holdings by TPG, alongside Corpay's strategic minority investment and the proposed 2030 option structure. The analysis is organised around transaction mechanics, purchase-price and enterprise-value considerations, operating performance, acquisition financing and potential future ownership economics.
 
-The analysis is based on public transaction materials and BILL's FY2026 Form 10-K and Q1 FY2027 Form 10-Q. The Excel model is published in this case-study folder and selected schedules have been reconciled. It remains an analyst-built working draft, not a completed or independently audited transaction model. [Download the TPG / Corpay / BILL transaction model](TPG_Corpay_BILL_Transaction_Model.xlsx).
+The transaction was announced on 19 November 2026 and remains subject to shareholder, regulatory and customary closing conditions. This case study does not assume that the transaction has completed.
+
+**Current workbook:** [Download the v7 integrated LBO model](BILL_TPG_Corpay_Integrated_LBO_Model_v7.xlsx).
+
+**Model status:** analyst-built working draft. The workbook is provided for review and further diligence; its outputs should not be treated as final transaction conclusions, committed financing terms or independently audited results.
 
 ## Transaction snapshot
 
@@ -23,90 +27,74 @@ The analysis is based on public transaction materials and BILL's FY2026 Form 10-
 | Expected completion | First half of 2027 |
 | Status | Definitive agreement announced; subject to shareholder, regulatory and customary closing conditions |
 
-The announced transaction is not yet completed. The analysis does not assume closing has occurred.
+The announced equity value is not enterprise value. Debt, corporate liquidity, customer funds, convertible-note settlement and other debt-like items require separate treatment in the purchase-price bridge.
 
-## Analytical work completed
+## Analytical framework
 
-### 1. Purchase-price and enterprise-value bridge
+### 1. Purchase price and enterprise value
 
-The working model builds the equity purchase-price calculation from diluted equity instruments and then bridges to a preliminary enterprise value.
+The workbook includes a purchase-price framework intended to bridge fully diluted equity consideration to enterprise value. Key diligence areas include:
 
-| Selected model output | US$m |
-|---|---:|
-| Fully diluted equity purchase price | **5,962.1** |
-| Revolver balance included in bridge | 330.0 |
-| Convertible notes — principal basis | 1,523.5 |
-| Less: available corporate cash | (676.6) |
-| Less: corporate short-term investments | (678.1) |
-| **Preliminary enterprise value** | **6,460.9** |
+- Reconciliation of the diluted share count and all relevant equity awards.
+- Treatment of options where exercise-price or award-level data is not yet confirmed.
+- Separation of corporate cash and investments from customer funds and matching customer-fund obligations.
+- Convertible-note settlement, including change-of-control, make-whole, accrued-interest and capped-call mechanics.
+- Consistent treatment of lease liabilities in enterprise value and the operating metric used for valuation.
 
-The bridge excludes customer funds and the matching customer-fund deposits from corporate liquidity. Corporate short-term investments are treated separately from customer-fund investments. Convertible notes are included on a principal basis pending review of change-of-control, make-whole, accrued-interest and capped-call settlement mechanics. Lease liabilities are not included in this preliminary bridge; their treatment must be made consistent with the EBITDA and lease-expense presentation before finalising enterprise value.
-
-The equity purchase-price schedule includes common shares and disclosed equity awards. Options with unresolved exercise prices are not assigned an assumed intrinsic value; the relevant line remains subject to award-level diligence.
+No prior-version purchase-price or enterprise-value outputs are carried forward here as v7 results. They should be relied upon only after the v7 workbook has been fully recalculated and its source inputs and bridge independently checked.
 
 ### 2. Operating performance and EBITDA adjustments
 
-The historical financial framework uses BILL's reported LTM September 2026 results.
+The model framework uses BILL's reported financial statements as the starting point for historical operating performance. Adjustments to EBITDA require particular care:
 
-| Selected operating metric | US$m |
-|---|---:|
-| LTM revenue | **1,692.5** |
-| LTM reported EBITDA (model calculation) | **122.9** |
-| LTM stock-based compensation, before overlap adjustment | 211.7 |
-| LTM restructuring expense | 106.4 |
-| SBC add-back excluding SBC already included in restructuring | 195.4 |
-| **Illustrative adjusted EBITDA** | **424.7** |
+- Stock-based compensation must be reconciled to the reported expense and checked for overlap with restructuring charges.
+- Restructuring adjustments should be assessed for recurrence and supported by the underlying disclosures.
+- Reported EBITDA, analyst-adjusted EBITDA and any transaction-defined earnings measure should remain clearly distinguished.
 
-Adjusted EBITDA is an analyst-defined transaction measure, not a company-reported metric. The model removes the US$16.3m of LTM stock-based compensation already embedded in restructuring from the separate SBC add-back to avoid double counting. It currently treats the full US$106.4m restructuring charge as an EBITDA adjustment. That treatment is an explicit modelling assumption; some restructuring activity may recur, and the figure should not be read as a guaranteed sustainable earnings level.
+No adjusted EBITDA figure is presented as a final v7 conclusion in this README. Any such figure should be read alongside its calculation, source references and adjustment rationale in the workbook.
 
-### 3. Sources and uses
+### 3. Sources, uses and acquisition financing
 
-The working sources-and-uses schedule currently balances:
+The workbook contains an acquisition funding framework. A mechanically balanced sources-and-uses schedule does not establish that financing is committed, available or economically sustainable.
 
-| Model check | US$m |
-|---|---:|
-| Total uses | **8,015.6** |
-| Total sources | **8,015.6** |
-| Difference | **0.0** |
+The financing review should cover debt quantum, leverage, cash interest, fees, amortisation, liquidity, revolver capacity and downside funding requirements. In particular, downside cases must identify any funding shortfall rather than allowing a modelled revolver balance to exceed the stated facility commitment.
 
-The arithmetic balance is a mechanical check, not evidence that financing is committed. Financing plugs, transaction fees and other undisclosed funding terms remain illustrative where public transaction materials do not provide definitive inputs.
+### 4. Integrated forecast and returns analysis
 
-### 4. Integrated forecast and financing framework
+The model is intended to connect operating assumptions, cash generation, debt service and investor returns. Forecast outputs and returns should be treated as scenario-dependent and should be relied upon only where they reconcile to the underlying schedules and sensitivities.
 
-The workbook contains historical financials, operating assumptions, an integrated forecast framework, acquisition financing and a debt / cash schedule. The current FY2030E acquisition-financing scenario produces modelled net debt of approximately US$3.0bn. This is scenario output based on the model's financing assumptions, not a disclosed financing commitment or a forecast endorsed by either transaction party.
+### 5. Corpay's proposed 2030 option
 
-### 5. Corpay 2030 option scenario
-
-A separate scenario schedule tests the potential economics of Corpay's 2030 option. The current illustrative case shows approximately **3.2x MOIC** and **47.3% annualised IRR** over a three-year holding period.
-
-These are outputs of the analyst's selected assumptions, including entry value, ownership allocation, exit EBITDA / multiple and fees. They are not contractual returns, a fairness opinion, a valuation of the option, or a prediction that the option will be exercised. The option's legal terms, exercise mechanics, pricing provisions, governance rights and funding implications require review against the definitive documentation.
+The case study separately considers the economics of Corpay's proposed future ownership option. The option date, valuation basis, exercise price and associated mechanics must be consistent with the definitive agreement. Any modelled MOIC or IRR is an assumption-driven scenario, not a contractual return, fairness opinion or prediction that the option will be exercised.
 
 ## Key transaction considerations
 
-1. **Equity value is not enterprise value.** The announced approximately US$6.0bn figure is fully diluted equity value. Debt, available corporate liquidity and other debt-like items must be reconciled separately.
-2. **Customer funds are not free cash.** Funds held for customers and matching obligations are excluded from corporate cash and debt.
-3. **Convertible-note settlement is a material diligence item.** Principal is used provisionally; change-of-control and make-whole provisions may alter the settlement amount.
-4. **Liquidity requires classification.** Corporate cash and corporate short-term investments are distinguished from balances held for customers. Availability and encumbrance should be confirmed.
-5. **EBITDA adjustments require judgement.** SBC embedded in restructuring is not added back twice. The full restructuring add-back remains an explicit analyst assumption rather than a claim that every charge is non-recurring.
-6. **Financing is not fully evidenced by a balanced schedule.** Sources and uses currently balance, but debt terms, fees, financing commitments, amortisation and interest assumptions require further validation.
-7. **Corpay's minority investment is not automatically equivalent to control.** Ownership, accounting treatment, earnings attribution, governance and the 2030 option must be assessed separately.
+1. **Equity value is not enterprise value.** The announced approximately US$6.0bn figure is fully diluted equity value; debt and liquidity adjustments must be reconciled separately.
+2. **Customer funds are not free cash.** Customer balances and matching obligations should be excluded from corporate liquidity.
+3. **Convertible-note settlement is a material diligence item.** Principal value alone may not represent the transaction settlement amount.
+4. **Liquidity classification matters.** Corporate cash and investments must be distinguished from customer balances, restricted amounts and encumbered assets.
+5. **EBITDA adjustments require judgement.** SBC and restructuring adjustments should be reconciled without double counting and assessed for sustainability.
+6. **Financing capacity must hold in downside cases.** Revolver usage should be capped at the committed facility amount, with any residual funding deficit shown explicitly.
+7. **Minority ownership is not automatically control.** Corpay's initial ownership, governance rights, accounting treatment and proposed 2030 option should be assessed separately.
 
-## Model status and open items
+## Model status and remaining diligence
 
-**Status: working integrated transaction model; selected schedule reconciliations completed; full model audit outstanding.**
+**Status: v7 workbook published; working draft; further validation required before relying on outputs.**
 
-The published workbook remains a working draft. Before relying on the outputs, the remaining work includes:
+The principal review items are:
 
-- Recalculate the complete workbook and review formula integrity across all schedules.
-- Complete the integrated three-statement and debt / cash-flow reconciliation.
-- Validate the diluted share count, options, ESPP and performance-award treatment against definitive award data.
-- Confirm convertible-note settlement and capped-call mechanics under the transaction agreement.
-- Confirm which corporate cash and investment balances are available and unencumbered.
+- Recalculate the complete workbook and inspect formula integrity across all schedules.
+- Reconcile historical financial statements to BILL's filings and confirm the forecast's three-statement and cash / debt linkages.
+- Validate diluted shares, options, ESPP and performance-award treatment against definitive award data.
+- Confirm convertible-note settlement and capped-call mechanics under the transaction documentation.
+- Confirm which cash and investment balances are corporate, available and unencumbered.
 - Review lease-liability treatment consistently across enterprise value and EBITDA.
-- Validate acquisition financing, interest, fees, amortisation and funding sources against committed documentation.
-- Complete operating, valuation, leverage and returns sensitivities, with all central cases tied to the main model.
+- Validate financing terms, fees, interest, amortisation, facility limits and funding sources against committed documentation.
+- Test downside liquidity and ensure any funding gap is explicitly disclosed.
+- Confirm the 2030 option date, pricing provisions, exercise mechanics and return calculation against the definitive agreement.
+- Ensure sensitivities are live-linked to the main model and that model checks capture balance-sheet, cash-flow and funding exceptions.
 
-A balanced sources-and-uses schedule and a reconciled formula do not, by themselves, establish economic validity or completion of the model.
+Historical model outputs from earlier workbook versions have deliberately been omitted from this page. They should not be attributed to v7 unless independently recalculated and reconciled to the published workbook.
 
 ## Primary sources
 
