@@ -2,7 +2,7 @@
 
 **Review date:** 4 December 2026  
 **Workbook reviewed:** v9 working draft, generated from the published v8 workbook  
-**Repository status:** v8 remains the committed workbook; v9 is supplied separately in the current conversation pending binary upload  
+**Repository status:** v9 is committed in the case-study folder and is the canonical working workbook  
 **Workbook valuation date:** 13 November 2026  
 **Status:** Improved working takeover valuation and illustrative accretion / dilution model. Not a completed integrated merger model.
 
