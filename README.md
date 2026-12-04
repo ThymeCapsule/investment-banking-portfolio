@@ -10,7 +10,7 @@ A focused collection of company valuation, transaction-analysis and corporate-cr
 |---|---|---|
 | [EA consortium take-private](transaction-case-studies/ea-take-private/README.md) | Approx. US$55bn sponsor take-private; consortium control, equity rollover, acquisition debt and sponsor returns | Transaction closed 4 Aug 2026. US$210/share; PIF, Silver Lake and Affinity Partners; no independent LBO returns published. |
 | [Take-Two / Grand Theft Auto](valuation-case-studies/take-two-gta-franchise/README.md) | Franchise economics; intellectual-property valuation; recurring online monetisation and launch-cycle risk | Research framework. GTA is a Rockstar / Take-Two franchise, not a standalone M&A transaction; no standalone GTA financials or valuation published. |
-| [TPG / Corpay / BILL](transaction-case-studies/tpg-corpay-bill/README.md) | US$6.0bn take-private; purchase-price and enterprise-value bridge; acquisition financing; integrated forecast; Corpay strategic option | Integrated transaction model with selected reconciliations: US$6,460.9m preliminary EV, US$424.7m illustrative adjusted EBITDA and balanced US$8,015.6m sources and uses. Corpay option scenario: 3.2x MOIC / 47.3% annualised IRR under illustrative assumptions. [Open the Excel model](transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx). Announced 19 Nov 2026 at US$63.25 per share. |
+| [TPG / Corpay / BILL](transaction-case-studies/tpg-corpay-bill/README.md) | Take-private transaction analysis; purchase-price and enterprise-value bridge; acquisition financing; forecast and strategic-option scenarios | Working transaction-model case. Outputs remain preliminary and should not be treated as final until the workbook's open source, formula and scenario checks are closed. [Open the Excel model](transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx). Announced 19 Nov 2026 at US$63.25 per share. |
 | [DoorDash / Instacart](transaction-case-studies/doordash-instacart/README.md) | Approx. US$17bn stock-and-cash strategic merger; financing, accretion / dilution and regulatory analysis | US$65.00 per share; at least 75% cash, stock capped at 25%; JPMorgan bridge commitment. |
 | [Intuit / Mailchimp](transaction-case-studies/intuit-mailchimp/README.md) | US$3.68bn enterprise-value divestiture; carve-out, standalone valuation and sponsor returns | All-cash sale; Intuit to reinvest US$368m into Bending Spoons equity. |
 | [Marvell / Lumentum](transaction-case-studies/marvell-lumentum/README.md) | US$115bn all-stock combination; exchange ratio, pro forma ownership, dilution and AI optical-connectivity strategy | Fixed 4.500 exchange ratio; announced pro forma ownership 67% / 33%. |
@@ -34,7 +34,7 @@ These are the canonical workbooks currently stored in the repository. Read each 
 
 These transaction workbooks have different scopes. Read the corresponding case documentation and model review before interpreting outputs.
 
-## Corporate credit analysis
+## Financial institutions & wealth management\n\nA dedicated FIG / asset and wealth management research stream is being established, covering asset-management economics, global wealth franchises, alternative managers and strategic M&A. The cases are currently a research agenda, not completed valuation work. The framework sets out the proposed BlackRock, UBS and Apollo analyses, FIG-specific operating drivers, valuation methods and publication standards.\n\n[Open Financial Institutions & Wealth Management](financial-institutions-wealth-management/README.md).\n\nThe existing [NatWest Group](valuation-case-studies/natwest-group/README.md) case provides the bank-model foundation.\n\n## Corporate credit analysis
 
 [Corporate Credit Risk Analysis — LVMH, Richemont and BHP](https://github.com/ThymeCapsule/banking-credit-risk-analytics)
 
@@ -48,7 +48,7 @@ A newer integrated three-statement LVMH DCF model has since been developed. The 
 
 ## Analytical approach
 
-The work is organised around a decision question, a traceable model and a conclusion proportionate to the evidence. The portfolio's release discipline is set out in [Modelling Standards](docs/MODELLING_STANDARDS.md).
+The work is organised around a decision question, a traceable model and a conclusion proportionate to the evidence. The portfolio's release discipline is set out in [Modelling Standards](docs/MODELLING_STANDARDS.md). Financial-institution cases use sector-specific operating drivers rather than applying an industrial-company template to banks, asset managers or wealth franchises.
 
 - Separate reported data, market observations, derived figures and analyst assumptions.
 - Date-stamp valuation inputs and identify mismatched reporting dates.
