@@ -2,6 +2,21 @@
 
 Market references are set to 9 November 2026 unless the relevant workbook states otherwise. Risk inputs were taken from the latest retrieved observations and/or country-premium tables, checked 10 November 2026. Always refresh data before reuse.
 
+## Frasers Group / Accent Group
+
+The Frasers–Accent workbook v8 has a valuation date of 13 November 2026. Its market inputs use different observation dates; the workbook should not be read as a same-day market snapshot.
+
+- Frasers announcement — unconditional cash offer and best-and-final offer price: https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03154131-2A1706534
+- Frasers Form 604 — change in substantial holding: https://company-announcements.afr.com/asx/ax1/49071131-e463-11f1-a91c-125e5cae6bdb.pdf
+- Accent target statement and Independent Board Committee recommendation: https://www.accentgr.com.au/investor/target-statement
+- Offer-period extension report: https://insideretail.com.au/business/financial/frasers-extends-offer-for-accent-group-shareholders-in-takeover-bid-202609
+- Frasers Group historical share-price data: https://www.londonstockexchange.com/stock/FRAS/frasers-group-plc/company-page
+- Australian government bond yields: https://www.rba.gov.au/statistics/tables/
+- GBP/AUD historical exchange-rate reference: https://www.rba.gov.au/statistics/frequency/exchange-rates.html
+- Damodaran country equity-risk premia: https://pages.stern.nyu.edu/adamodar/New_Home_Page/datafile/ctrypremtable.htm
+
+Workbook-specific open items include the headline maximum consideration reconciliation, peer beta sourcing, Accent book net assets, lease-basis comparability and the support for operating and synergy assumptions. The workbook also contains inconsistent Form 604 dates and a stale market-data commentary cell; resolve these against the primary documents before final release.
+
 ## Signet Jewelers
 - Q2 FY27 results release, 9 September 2026: https://www.signetjewelers.com/investors/financial-news-releases/financial-news-release/2026/Signet-Jewelers-Reports-Second-Quarter-Fiscal-2027-Results/default.aspx
 - SEC Form 10-Q, quarter ended 1 August 2026: https://www.sec.gov/Archives/edgar/data/832988/000083298826000229/sig-20260801.htm
@@ -30,4 +45,5 @@ Market references are set to 9 November 2026 unless the relevant workbook states
 - Share-price references: https://www.investing.com/equities/royal-bank-of-scotland-historical-data ; https://www.investing.com/equities/lloyds-banking-grp-historical-data ; https://www.investing.com/equities/barclays-historical-data ; https://www.investing.com/equities/hsbc-holdings-historical-data
 
 ## Data and method caveats
+
 Company disclosures are primary for financial information. Market-data pages are used only for dated price/rate snapshots. Damodaran ERP inputs are estimates and are not market prices. Peer comparisons are indicative and not perfectly like-for-like. Workbook notes identify assumptions that are not directly disclosed by the companies.
