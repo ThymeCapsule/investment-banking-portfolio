@@ -40,7 +40,7 @@ Each published case will include a dated source register, reported-versus-derive
 
 A case will move from **research** to **in development** only when source collection and model architecture are underway. It will be labelled **published** only after the workbook, review note and limitations are available in the repository.
 
-## Existing related work
+## Case study in progress\n\n[BlackRock — Asset Management Valuation & Strategic Analysis](blackrock/README.md)\n\nInitial research baseline established using the Q3 2026 earnings release and FY2025 Form 10-K. The operating model and valuation are not yet published.\n\n## Existing related work
 
 - [NatWest Group — integrated bank credit, capital and valuation framework](../valuation-case-studies/natwest-group/README.md)
 - [Corporate Credit Risk Analysis — LVMH, Richemont and BHP](https://github.com/ThymeCapsule/banking-credit-risk-analytics)
