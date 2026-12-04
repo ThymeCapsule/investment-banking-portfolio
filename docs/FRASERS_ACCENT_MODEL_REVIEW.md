@@ -1,75 +1,107 @@
 # Frasers Group / Accent Group — Transaction Model Review
 
-**Review date:** 11 November 2026  
-**Working file:** Frasers_Accent_Takeover_Model_v7_Review_Corrected.xlsx  
-**Status:** Rebuild required; not yet a complete integrated merger model.
+**Review date:** 4 December 2026  
+**Workbook reviewed:** [Frasers_Accent_Takeover_Model_v8.xlsx](../transaction-case-studies/frasers-accent/Frasers_Accent_Takeover_Model_v8.xlsx)  
+**Workbook valuation date:** 13 November 2026  
+**Status:** Published working model; further rebuild and validation required. Not a complete integrated merger model.
 
-## 1. What the current workbook does
+## 1. Scope and workbook structure
 
-The workbook contains an Accent standalone forecast and rent-adjusted FCFF DCF, three operating scenarios, offer-premium analysis, trading comparables, a limited precedent-transaction section, a valuation football field and an illustrative Frasers EPS accretion / dilution calculation.
+The v8 workbook contains 24 worksheets and approximately 1,933 formula cells. Its schedules cover transaction assumptions, timing and consideration; Accent historical financials and standalone forecasts; low, base and high operating scenarios; rent-adjusted FCFF DCF and valuation sensitivities; offer premium, ownership and control-threshold analysis; trading comparables and precedent references; Frasers / Accent illustrative merger economics and synergy assumptions; EPS accretion / dilution; and source notes, formula checks and model-scope controls.
 
-The v7 working file was recalculated in LibreOffice on 11 November 2026:
-- No formula-error values (#REF!, #DIV/0!, #VALUE!, #NAME?, #N/A) were detected.
-- The programmed historical tie-out, DCF sensitivity-centre, terminal FCFF, scenario-selection, share-count sanity, WACC-versus-growth and offer-price linkage checks returned PASS.
-- Seven source / methodology gates remained OPEN.
-- Four model-completeness gates were added and remain OPEN: sources & uses / funding waterfall; debt schedule; purchase-price allocation / pro forma balance sheet; integrated buyer / target forecasts.
-- The workbook now states “FORMULA CHECKS PASS - SOURCE / SCOPE GATES OPEN” rather than “ALL CHECKS PASS”.
+The model is best described as a **takeover valuation and illustrative accretion / dilution model**. It is not a fully integrated merger model.
 
-These are mechanical workbook checks only. They do not constitute an independent audit of every formula, source, accounting treatment or transaction assumption.
+## 2. Mechanical integrity and control status
 
-## 2. Current model-derived outputs
+| Control | Workbook result |
+|---|---|
+| Checks sheet overall status | OK |
+| Formula review flags | 0 |
+| Open source / methodology items | 9 |
+| Controls sheet overall status | OK |
+| Open model-control items | 4 |
+| Controls marked NOT BUILT | 1 |
+| Controls marked ERROR | 0 |
+| Integrated balance sheet and three-statement cash flow | NOT BUILT |
 
-| Metric | Recalculated output |
+The workbook contains 1,933 formula cells. No formula-error values were found in the cached worksheet results during this review. The visible # in Controls is a header marker, not an Excel error.
+
+These checks establish only that the programmed tests pass. They do not independently validate every formula, source, accounting treatment, forecast assumption or transaction term.
+
+## 3. Selected model-derived outputs
+
+| Metric | v8 output |
 |---|---:|
-| Offer price | A$0.65/share |
-| Selected base-case DCF | Approximately A$1.01/share |
-| Downside scenario | Approximately A$0.75/share |
-| Management-plan scenario | Approximately A$1.40/share |
-| Illustrative FY28 EPS accretion | Approximately 6.1% |
-| Open source / model-scope gates | 11 |
+| Offer price | A$0.65 / share |
+| Low-case DCF | A$0.729 / share |
+| Base-case DCF | A$0.994 / share |
+| High-case DCF | A$1.396 / share |
+| Base-case WACC | 12.05% |
+| Base-case terminal value / enterprise value | 66.0% |
+| Illustrative FY+1 EPS accretion | 5.2% |
+| Illustrative FY+2 EPS accretion | 6.4% |
+| Illustrative FY+3 EPS accretion | 7.9% |
 
-The outputs depend on analyst assumptions for operating margins, growth, WACC, terminal growth, synergies and financing. They are not a fairness opinion, target price or investment recommendation. The accretion calculation is illustrative and does not yet incorporate a fully integrated pro forma balance sheet, purchase accounting or detailed debt schedule.
+The DCF scenarios and accretion outputs depend on analyst assumptions for operating performance, WACC, terminal growth, synergies and financing. The terminal value represents approximately 66% of base-case enterprise value, making the valuation sensitive to long-term assumptions.
 
-## 3. Critical issues to resolve
+The accretion calculation is illustrative. It does not yet incorporate a fully integrated pro forma balance sheet, a complete purchase-price allocation or a detailed debt schedule. The model's FY+1 to FY+3 periods align with Accent FY27E to FY29E, rather than calendar years.
+
+## 4. Critical issues to resolve
 
 ### A. Transaction consideration and share count
 
-The workbook flags a difference between the A$315.8m maximum consideration referenced in one source and approximately A$301.3m implied by 463.5m shares at A$0.65. Reconcile the bidder's statement, offer mechanics, relevant share classes, options and fully diluted share count. Do not use a derived residual share count as a fact.
+The model compares approximately A$315.8m of headline maximum consideration with approximately A$301.3m implied by 463.5m basic non-bidder shares at A$0.65. The A$14.5m difference implies approximately 22.3m additional securities, but these have not been confirmed as options or rights and are excluded from the model's share count.
+
+Reconcile the bidder's statement and offer mechanics, relevant share classes, options and fully diluted share count. Do not use the residual as a factual securities balance.
 
 ### B. Ownership and accounting treatment
 
-Refresh Frasers' latest relevant interest and determine the correct accounting treatment at each ownership level. The model must distinguish an existing associate investment from newly acquired shares and must not attribute 100% of Accent earnings to Frasers without a supported consolidation assumption.
+The workbook records Frasers' holding as 150.296m shares, approximately 25.00% of Accent's 601.186m shares on issue. Approximately 6.0m additional shares would be required to reach 26%, assuming the share count remains unchanged.
 
-### C. Standalone financials and forecast
+The source notes refer to Form 604 dates of 19 and 20 November 2026. Resolve this discrepancy against the original filing and use one consistent date throughout the workbook.
 
-Reconcile Accent's reported and underlying historical financials to the Appendix 4E and financial statements. Build a consistent standalone forecast with revenue, gross margin, operating expenses, lease accounting, tax, working capital, capex, depreciation and net debt. The current operating cases are analyst scenarios and need source-backed driver support.
+Determine the correct accounting treatment at each ownership level. Distinguish the existing associate investment from newly acquired shares, and do not attribute 100% of Accent earnings to Frasers without a supported consolidation assumption. If control is obtained, model the relevant step-acquisition accounting and remeasurement of any previously held interest.
 
-### D. Lease accounting
+### C. Purchase accounting
 
-The DCF uses rent-adjusted / pre-AASB 16 operating earnings and excludes lease liabilities from net debt. Confirm that cash rent, lease depreciation and lease interest are treated consistently in historicals, forecast FCFF, enterprise value, peer multiples and precedent data.
+Accent book net assets remain blank in Inputs, and goodwill is therefore not calculated. The model's identifiable-intangibles percentage and useful-life assumptions are illustrative rather than supported by a valuation exercise.
 
-### E. Comps and precedents
+Populate the source balance sheet and build fair-value uplifts, identifiable intangibles, deferred tax, goodwill, transaction costs and amortisation. Link these adjustments into pro forma earnings and EPS.
 
-The current peer set mixes currencies, fiscal year-ends, reporting periods and levels of comparability. Some EBIT / NPAT figures are derived or proxy measures. Rebuild the peer set with explicit inclusion criteria, common valuation date, consistent lease basis and clear LTM / NTM labels. The two precedent examples do not support a statistically meaningful control-premium range; remove placeholder premium conclusions until the sample is expanded.
+### D. Integrated financial statements and funding
 
-### F. Frasers funding and accretion / dilution
+The integrated balance sheet and three-statement cash flow are explicitly marked NOT BUILT. A complete merger model requires sources and uses, cash available, debt capacity, debt tranches, fees, amortisation, interest on average debt, tax effects, refinancing and a balanced pro forma opening balance sheet.
 
-The current model assumes a cash-funded transaction and uses a simplified cost-of-debt approach. A full merger model needs sources & uses, cash available, debt capacity, debt tranches, fees, amortisation, interest on average debt, tax effects and any refinancing. Add scrip consideration only as a separately controlled scenario with share issuance and dilution.
+Build linked buyer and target income statements, balance sheets and cash flow statements. Include balance checks and a cash roll-forward.
 
-### G. Purchase accounting and pro forma statements
+### E. Market data and source-note consistency
 
-Build purchase-price allocation, asset / intangible fair-value step-ups, deferred tax, goodwill, transaction costs and a pro forma opening balance sheet. Link these adjustments into pro forma depreciation / amortisation, interest, tax and EPS.
+The workbook valuation date is 13 November 2026. Frasers' share price, GBP/AUD and the Australian 10-year yield are recorded as refreshed to 13 November, while a market-data note still states that those values remain dated 21 October. Reconcile the stale note to the actual input sources and dates.
 
-### H. Synergies and integration costs
+The Accent price is recorded as the last available close on 12 November 2026. Keep the different observation dates explicit rather than implying all inputs are same-day market data.
 
-Separate revenue and cost synergies, gross and net synergies, run-rate and phased delivery, probability weighting, implementation costs and one-off integration costs. Include a zero-synergy downside and break-even synergy analysis.
+### F. Cost of capital and DCF
 
-## 4. Target workbook architecture
+The base-case WACC is approximately 12.05%, with a 6.0% equity risk premium assumption and a 1.30x relevered beta assumption. The peer beta cross-check is unpopulated. Source and date-stamp raw peer betas, unlever and relever them, and document the selected beta.
+
+The terminal value is approximately 66.0% of base-case enterprise value. Retain the exit-multiple cross-check, expand sensitivity analysis and explain the implications of terminal-value dependence.
+
+### G. Comparable companies and precedents
+
+The peer set mixes reporting periods and earnings bases. Rebuild it with explicit inclusion criteria, a common valuation date, consistent lease treatment and clear LTM / NTM labels. The precedent sample is too thin to support a statistically meaningful control-premium range; retain individual precedents as context only until the sample is expanded.
+
+### H. Forecasts, synergies and EPS
+
+The FY27 scenario drivers and synergies remain analyst overlays. Separate revenue and cost synergies, gross and net synergies, run-rate and phased delivery, probability weighting, implementation costs and one-off integration costs. Include a zero-synergy downside and break-even synergy analysis.
+
+Reconcile statutory and adjusted EPS bases before presenting accretion / dilution as a decision-useful output. Check that existing associate earnings are not double-counted when modelling the post-transaction earnings contribution.
+
+## 5. Target architecture for the next release
 
 | Order | Worksheet | Purpose |
 |---:|---|---|
 | 1 | Cover / Guide | Scope, date, units, version, sheet map and limitations |
-| 2 | Summary | Transaction snapshot, valuation range, key outputs and recommendation framework |
+| 2 | Summary | Transaction snapshot, valuation range, key outputs and decision framework |
 | 3 | ModelChecks | Formula, accounting, sources & uses, balance-sheet and source-gate checks |
 | 4 | Timing | Financial year-ends, stub periods, close date and forecast timing |
 | 5 | DealAssumptions | Offer price, ownership, consideration mix, fees, close date and transaction terms |
@@ -84,26 +116,28 @@ Separate revenue and cost synergies, gross and net synergies, run-rate and phase
 | 14 | ProForma_IS | Combined earnings, synergies, financing and amortisation |
 | 15 | Accretion_Dilution | Standalone vs pro forma EPS by period and funding case |
 | 16 | Valuation | Target DCF and enterprise-to-equity bridge |
-| 17 | Trading_Comps | Comparable companies with standardised metrics |
+| 17 | Trading_Comps | Standardised comparable companies |
 | 18 | Precedents | Sourced deal screen and transaction multiples / premiums |
 | 19 | Sensitivities | Offer price, funding mix, rates, synergies, WACC and terminal growth |
 | 20 | Sources | Source register, analyst assumptions and open diligence questions |
 
-## 5. Release gates
+## 6. Release gates
 
 - [ ] Bidder's statement and offer terms independently reconciled.
 - [ ] Fully diluted share count and consideration reconciled.
+- [ ] Form 604 date and ownership inputs reconciled.
 - [ ] Ownership and accounting treatment documented.
 - [ ] Historical statements tied to primary filings.
 - [ ] Standalone forecasts linked and internally consistent.
 - [ ] Sources equal uses.
 - [ ] Debt schedule and financing costs integrated.
 - [ ] Purchase accounting and pro forma balance sheet complete.
-- [ ] Pro forma EPS and synergies reconciled.
+- [ ] Integrated cash flow and balance checks complete.
+- [ ] Pro forma EPS and synergies reconciled on a consistent basis.
 - [ ] DCF and comparable-company outputs tied to valuation summary.
 - [ ] Sensitivity centres tie to base case.
 - [ ] All source and model-scope gates closed or clearly disclosed.
 
-## 6. Publication statement
+## 7. Publication statement
 
-Until these gates are met, describe the workbook as a **takeover valuation and illustrative accretion / dilution model under development**. Do not describe it as a completed merger model or a fully validated investment-banking transaction model.
+The v8 workbook is suitable for publication as a documented **working takeover valuation and illustrative accretion / dilution model**. It should not be described as a completed merger model, fairness opinion, fully validated investment-banking transaction model or investment recommendation until the outstanding release gates are resolved.
