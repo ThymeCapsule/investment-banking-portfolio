@@ -9,37 +9,64 @@ Assess Frasers Group's A$0.65 per-share cash offer for the shares in Accent Grou
 ## Transaction snapshot
 
 - Frasers launched an unconditional, all-cash on-market offer at **A$0.65 per Accent share** on 15 June 2026.
-- Frasers declared A$0.65 **best and final** on 28 October 2026; it stated that the consideration would not be increased. <Link url="https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03154131-2A1706534" title="Frasers announcement — best and final offer price"/>.
-- Frasers' Form 604 records voting power increasing from 23.94% to **25.00%** following purchases through 19 November 2026 (150,295,808 shares out of 601,185,674). <Link url="https://company-announcements.afr.com/asx/ax1/49071131-e463-11f1-a91c-125e5cae6bdb.pdf" title="Form 604 — change in substantial holding"/>.
-- The offer period has been extended to **29 January 2027**. <Link url="https://insideretail.com.au/business/financial/frasers-extends-offer-for-accent-group-shareholders-in-takeover-bid-202609" title="Offer-period extension report"/>.
-- Accent's Independent Board Committee recommends that shareholders reject the offer. <Link url="https://www.accentgr.com.au/investor/target-statement" title="Accent target statement and shareholder information"/>.
+- Frasers declared A$0.65 **best and final** on 28 October 2026; it stated that the consideration would not be increased. [Frasers announcement — best and final offer price](https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03154131-2A1706534).
+- The workbook records Frasers' holding as **150.296m shares / approximately 25.00%**. The source register and check notes refer to Form 604 notices dated 19 and 20 November 2026; reconcile the notice date against the original filing before final release. [Form 604 — change in substantial holding](https://company-announcements.afr.com/asx/ax1/49071131-e463-11f1-a91c-125e5cae6bdb.pdf).
+- The offer period has been extended to **29 January 2027**. [Offer-period extension report](https://insideretail.com.au/business/financial/frasers-extends-offer-for-accent-group-shareholders-in-takeover-bid-202609).
+- Accent's Independent Board Committee recommends that shareholders reject the offer. [Accent target statement and shareholder information](https://www.accentgr.com.au/investor/target-statement).
 
-The A$0.65 offer price is therefore not a live market price or a confirmed transaction outcome. The offer remains subject to its stated period and applicable takeover mechanics.
+The A$0.65 offer price is not a live market price or a confirmed transaction outcome. The offer remains subject to its stated period and applicable takeover mechanics.
 
-## Current analytical work
+## Published working model
 
-The latest located local working workbook is `Frasers_Accent_Takeover_Model_v7_Luke_Structure.xlsx`, with a valuation date of 13 November 2026. It includes:
-- Accent historical financial analysis and a standalone operating forecast.
-- Management-plan, base and downside scenarios.
-- Rent-adjusted FCFF DCF and valuation sensitivities.
-- Offer premium and ownership-threshold analysis.
-- A preliminary trading-comparables and precedent-transactions section.
-- An illustrative Frasers EPS accretion / dilution calculation.
-- A checks sheet separating formula tests from source and methodology items that remain open.
+**[Download the Frasers–Accent takeover model v8](Frasers_Accent_Takeover_Model_v8.xlsx)**
 
-The workbook is a **takeover valuation and illustrative accretion / dilution model**, not a complete integrated merger model. It has not yet been published as a workbook in this repository. Its 13 November ownership input of 23.94% is superseded by the 19 November Form 604 showing 25.00%; market, FX and risk-free-rate inputs also require refresh before the model is relied upon.
+The v8 workbook is stored in this repository. It contains 24 worksheets covering transaction assumptions, consideration, standalone historicals and forecasts, DCF valuation, trading comparables, precedent references, offer-premium analysis, ownership thresholds, synergies, illustrative merger economics, accretion / dilution, source notes and model controls.
 
-## Next model amendments
+The workbook is a **takeover valuation and illustrative accretion / dilution model**, not a complete integrated merger model.
 
-1. Update Frasers' existing holding to 150.296m shares / 25.00% using the 19 November Form 604, and refresh the control-threshold analysis.
-2. Refresh the valuation date, Accent market price, Frasers share price, AUD/GBP and Australian risk-free rate to a consistent date.
-3. Reconcile the headline maximum consideration to the bidder's statement, basic shares and any options or other securities; do not treat the unexplained implied share-count difference as confirmed dilution.
-4. Rebuild the comparable-company and precedent-transaction sets on consistent reporting periods and lease treatment.
-5. Complete sources and uses, debt funding, purchase-price allocation, pro forma balance sheet, combined income statement, synergies and integration costs before describing the work as a complete merger model.
+### Selected model outputs
+
+At the workbook's **13 November 2026** valuation date and selected base scenario:
+
+| Metric | Model output |
+|---|---:|
+| Offer price | A$0.65 / share |
+| Low-case DCF | A$0.73 / share |
+| Base-case DCF | A$0.99 / share |
+| High-case DCF | A$1.40 / share |
+| Base-case WACC | 12.05% |
+| Base-case terminal value / enterprise value | 66.0% |
+| Illustrative FY+1 accretion | 5.2% |
+| Illustrative FY+2 accretion | 6.4% |
+| Illustrative FY+3 accretion | 7.9% |
+
+These are model-derived outputs, not independently validated fair values or a fairness opinion. The DCF is particularly sensitive to terminal value, and the accretion analysis is not supported by a complete integrated pro forma balance sheet and three-statement forecast.
+
+### Model-control status at v8
+
+- Formula and programmed integrity checks return **OK**.
+- The workbook reports **9 open source / methodology items**.
+- The separate controls sheet reports **4 open items**, including the unresolved consideration reconciliation, missing peer beta inputs and missing Accent book net assets.
+- The integrated balance sheet and three-statement cash flow are **not built**.
+- The headline maximum payable of approximately A$315.8m exceeds the basic-share cost of approximately A$301.3m by A$14.5m. The implied 22.3m additional securities have not been verified and remain excluded from the model's per-share share count.
+
+Mechanical checks do not validate the quality of assumptions, source interpretation or accounting treatment.
+
+## Priority work remaining
+
+1. Reconcile the bidder's headline maximum consideration to the bidder's statement, basic shares, options and other securities. Do not treat the implied 22.3m residual securities as confirmed dilution.
+2. Reconcile the Form 604 notice date and standardise the ownership source note across the workbook.
+3. Resolve contradictory market-data commentary: the market input values are recorded as refreshed to 13 November, while one source-note cell still says Frasers' share price, FX and the Australian 10-year yield remain dated 21 October.
+4. Complete peer beta sourcing and document the equity risk premium, size premium, cost of debt and gearing assumptions.
+5. Populate Accent's book net assets and complete purchase-price allocation, including identifiable intangible assets, deferred tax and goodwill.
+6. Build sources and uses, a detailed debt schedule, integrated buyer / target forecasts, a pro forma balance sheet and cash flow statement.
+7. Reconcile statutory and adjusted EPS bases; expand synergy timing, probability weighting, integration costs and break-even analysis.
+8. Standardise trading comparables and expand the precedent set, with consistent reporting periods and lease treatment.
 
 ## Required conclusion format
 
 The final case study will answer:
+
 1. What is the undisturbed share price and offer premium?
 2. What equity value and enterprise value does the offer imply?
 3. What does the standalone DCF and trading-comparables analysis indicate?
@@ -50,6 +77,6 @@ The final case study will answer:
 
 ## Release status
 
-**In development.** The offer mechanics, ownership, source base, peer set and transaction model architecture remain subject to validation. No fairness opinion, investment recommendation or price target is expressed.
+**In development.** The workbook is published as v8 for transparency, but transaction consideration, accounting, source consistency, peer calibration and integrated merger-model scope remain subject to validation. No fairness opinion, investment recommendation or price target is expressed.
 
 Independent educational modelling work only.
