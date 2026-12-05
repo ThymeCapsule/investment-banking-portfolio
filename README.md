@@ -30,11 +30,19 @@ These are the canonical workbooks currently stored in the repository. Read each 
 ## Current canonical transaction workbooks
 
 - [Frasers / Accent takeover valuation and illustrative accretion model — v9](transaction-case-studies/frasers-accent/Frasers_Accent_Takeover_Model_v9.xlsx)
-- [TPG / Corpay / BILL transaction model](transaction-case-studies/tpg-corpay-bill/TPG_Corpay_BILL_Transaction_Model.xlsx)
+- [TPG / Corpay / BILL transaction model](transaction-case-studies/tpg-corpay-bill/BILL_TPG_Corpay_Integrated_LBO_Model_v7.xlsx)
 
 These transaction workbooks have different scopes. Read the corresponding case documentation and model review before interpreting outputs.
 
-## Financial institutions & wealth management\n\nA dedicated FIG / asset and wealth management research stream is being established, covering asset-management economics, global wealth franchises, alternative managers and strategic M&A. The cases are currently a research agenda, not completed valuation work. The framework sets out the proposed BlackRock, UBS and Apollo analyses, FIG-specific operating drivers, valuation methods and publication standards.\n\n[Open Financial Institutions & Wealth Management](financial-institutions-wealth-management/README.md).\n\nThe existing [NatWest Group](valuation-case-studies/natwest-group/README.md) case provides the bank-model foundation.\n\n## Corporate credit analysis
+## Financial institutions & wealth management
+
+A dedicated FIG and asset / wealth management research stream is being developed across asset-management economics, global wealth franchises, alternative managers and strategic M&A. These cases are a research agenda, not completed valuation work. The framework sets out proposed BlackRock, UBS and Apollo analyses, FIG-specific operating drivers, valuation methods and publication standards.
+
+[Open Financial Institutions & Wealth Management](financial-institutions-wealth-management/README.md).
+
+The existing [NatWest Group](valuation-case-studies/natwest-group/README.md) case provides the bank-model foundation.
+
+## Corporate credit analysis
 
 [Corporate Credit Risk Analysis — LVMH, Richemont and BHP](https://github.com/ThymeCapsule/banking-credit-risk-analytics)
 
