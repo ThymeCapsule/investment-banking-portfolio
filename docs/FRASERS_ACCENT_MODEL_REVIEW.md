@@ -66,7 +66,7 @@ Frasers' recorded holding is approximately 150.296m shares, or 25.00% of Accent'
 
 **The model does not assume that 26% automatically gives Frasers control.** Control requires an IFRS 10 assessment of substantive rights, relevant activities, exposure to variable returns and the ability to use power to affect returns. The control switch remains off pending evidence.
 
-The source workbook contains conflicting Form 604 notice dates of 19 and 20 November 2026. Verify the original filing before closing the source item.
+The Form 604 is dated 20 November 2026 and records the underlying change in relevant interest on 19 November 2026. The source note should distinguish the document date from the effective change date.
 
 ### C. Purchase-price allocation
 
@@ -97,7 +97,7 @@ FY27 scenario drivers and synergy assumptions remain analyst overlays. The model
 ## 5. Release gates
 
 - [ ] Reconcile bidder's maximum payable to the offer document and fully diluted capital structure.
-- [ ] Verify Form 604 filing date and latest holding.
+- [ ] Confirm the workbook labels the Form 604 document date as 20 November 2026 and the underlying change date as 19 November 2026; refresh the holding only from a later primary filing.
 - [ ] Complete IFRS 10 control assessment and document acquisition date.
 - [ ] Populate carrying value of the existing interest and NCI measurement.
 - [ ] Extract Accent's complete FY26 balance sheet and tie it to primary filings.
