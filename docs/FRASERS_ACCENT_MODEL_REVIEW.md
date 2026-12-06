@@ -86,7 +86,7 @@ The model does not calculate Frasers debt / EBITDA because bidder EBITDA is not 
 
 ### F. Market data, WACC and comparable companies
 
-The valuation date is 13 November 2026. Accent's last available share-price close is dated 12 November; Frasers' share price, FX and Australian 10-year yield are dated 13 November. These mixed observation dates are now stated explicitly. The Form 604 source-date conflict remains open.
+The valuation date is 13 November 2026. Accent's last available share-price close is dated 12 November; Frasers' share price, FX and Australian 10-year yield are dated 13 November. These mixed observation dates are stated explicitly. The Form 604 document date is 20 November 2026, while the underlying change in relevant interest occurred on 19 November 2026.
 
 Peer raw betas remain unpopulated. ERP, beta, size premium, cost of debt and gearing require dated support. The peer set still has mixed reporting periods and earnings bases; the precedent sample remains too thin for a robust statistical control-premium conclusion.
 
