@@ -10,7 +10,7 @@ Assess Frasers Group's A$0.65 per-share cash offer for the shares in Accent Grou
 
 - Frasers launched an unconditional, all-cash on-market offer at **A$0.65 per Accent share** on 15 June 2026.
 - Frasers declared A$0.65 **best and final** on 28 October 2026; it stated that the consideration would not be increased. [Frasers announcement — best and final offer price](https://cdn-api.markitdigital.com/apiman-gateway/ASX/asx-research/1.0/file/2924-03154131-2A1706534).
-- The workbook records Frasers' holding as **150.296m shares / approximately 25.00%**. The source register and check notes refer to Form 604 notices dated 19 and 20 November 2026; reconcile the notice date against the original filing before final release. [Form 604 — change in substantial holding](https://company-announcements.afr.com/asx/ax1/49071131-e463-11f1-a91c-125e5cae6bdb.pdf).
+- The workbook records Frasers' holding as **150.296m shares / approximately 25.00%**. The Form 604 is dated **20 November 2026** and reports that the change in relevant interest occurred on **19 November 2026**. These are distinct dates, not a conflicting source record. [Form 604 — change in substantial holding](https://company-announcements.afr.com/asx/ax1/49071131-e463-11f1-a91c-125e5cae6bdb.pdf).
 - The offer period has been extended to **29 January 2027**. [Offer-period extension report](https://insideretail.com.au/business/financial/frasers-extends-offer-for-accent-group-shareholders-in-takeover-bid-202609).
 - Accent's Independent Board Committee recommends that shareholders reject the offer. [Accent target statement and shareholder information](https://www.accentgr.com.au/investor/target-statement).
 
