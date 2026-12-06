@@ -55,7 +55,7 @@ Mechanical checks do not validate the quality of assumptions, source interpretat
 ## Priority work remaining
 
 1. Reconcile the bidder's headline maximum consideration to the bidder's statement, basic shares, options and other securities. Do not treat the implied 22.3m residual securities as confirmed dilution.
-2. Reconcile the Form 604 notice date and standardise the ownership source note across the workbook.
+2. Standardise the ownership source note across the workbook: Form 604 date 20 November 2026; underlying change date 19 November 2026.
 3. Resolve contradictory market-data commentary: the market input values are recorded as refreshed to 13 November, while one source-note cell still says Frasers' share price, FX and the Australian 10-year yield remain dated 21 October.
 4. Complete peer beta sourcing and document the equity risk premium, size premium, cost of debt and gearing assumptions.
 5. Populate Accent's book net assets and complete purchase-price allocation, including identifiable intangible assets, deferred tax and goodwill.
